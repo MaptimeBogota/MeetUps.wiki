@@ -25,3 +25,11 @@ Lo bueno de Rafa es que si había contribuido al mapa, por lo que no me tocaba e
 Cada uno comenzó a resolver notas de donde le interesaba, ya que había muchas abiertas por toda Colombia. Para Agosto, ya se habían resuelto las 2000 notas de Bogotá, y ahí comenzamos a trabajar en toda Colombia.
 
 Sin embargo, Rafa no estaba interesado en resolver las notas de Bogotá. Es más, él vive en Cúcuta y no le interesaba solo resolver las notas donde vive, ni tampoco las de solo Colombia. Él quería o aún, él quiere que esta iniciativa supere las fronteras. Él desde el principio quería resolver las notas de Latinoamérica. Es por él que hoy estamos aquí convocando a la comunidad Lationamericana, para que también. Gracias a esta idea, muchas de las decisiones tomadas tienen un mayor espectro, y ahora él mismo se las va a comentar.
+
+# Importancia de las notas
+
+ToDo Rafa
+
+# Demostración de resolución de notas
+
+ToDo Andres
