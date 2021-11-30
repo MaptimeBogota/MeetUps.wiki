@@ -38,7 +38,7 @@ ToDo JuanMelo
 
 * Buscar notas por Neis Pascal
 * Buscar notas por el mapa
-* Buscar notas por NotesReview
+* Buscar notas por NotesReview - https://ent8r.github.io/NotesReview/
 * Bajar notas en JOSM
 * Procesar nota
 * Commit de cambios
