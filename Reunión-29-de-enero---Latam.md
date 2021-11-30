@@ -30,6 +30,32 @@ Sin embargo, Rafa no estaba interesado en resolver las notas de Bogotá. Es más
 
 ToDo Rafa
 
+* Permite mantener un mapa vivo, procesando la retroalimentación de los usuarios.
+
 # Demostración de resolución de notas
 
-ToDo Andres
+ToDo JuanMelo
+
+* Buscar notas por Neis Pascal
+* Buscar notas por el mapa
+* Buscar notas por NotesReview
+* Bajar notas en JOSM
+* Procesar nota
+* Commit de cambios
+  * Descripción: Nota XXXX
+  * Hashtag: #ONL
+* Cerrar nota
+  * Mensaje personalizado
+  * Más mensaje predeterminado (links + hashtag)
+
+# Propuesta
+
+* Hacer una Notathon
+* Reportar la actividad a realizar sobre Latam, como un organizedEditing.
+* Ya tenemos el Hashtag para las notas y commits.
+* Tenemos el canal de telegram.
+* Tenemos la metodología.
+* Tenemos el Logo.
+* Hacer una página de descripción de la actividad de notas, para cada país en el que se trabaje
+  * https://bit.ly/osm-wiki-co
+  * -> https://wiki.openstreetmap.org/wiki/ES:Colombia/Notas
