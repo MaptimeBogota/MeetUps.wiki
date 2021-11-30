@@ -41,6 +41,7 @@ ToDo JuanMelo
 * Buscar notas por NotesReview - https://ent8r.github.io/NotesReview/
 * Bajar notas en JOSM
 * Procesar nota
+  * https://wiki.openstreetmap.org/wiki/ES:Colombia/Resoluci%C3%B3n_de_notas#Metodolog.C3.ADa
 * Commit de cambios
   * Descripción: Nota XXXX
   * Hashtag: #ONL
@@ -58,6 +59,7 @@ ToDo JuanMelo
 * Tenemos el canal de telegram.
   * https://bit.ly/osm-nl 
 * Tenemos la metodología.
+  * https://wiki.openstreetmap.org/wiki/ES:Colombia/Resoluci%C3%B3n_de_notas#Metodolog.C3.ADa
 * Tenemos el Logo.
 * Hacer una página de descripción de la actividad de notas, para cada país en el que se trabaje
   * https://bit.ly/osm-wiki-co
