@@ -52,8 +52,11 @@ ToDo JuanMelo
 
 * Hacer una Notathon
 * Reportar la actividad a realizar sobre Latam, como un organizedEditing.
+  * Similar a https://wiki.openstreetmap.org/wiki/Organised_Editing/Activities/Notes_resolution_in_Colombia
 * Ya tenemos el Hashtag para las notas y commits.
+  * #ONL
 * Tenemos el canal de telegram.
+  * https://bit.ly/osm-nl 
 * Tenemos la metodología.
 * Tenemos el Logo.
 * Hacer una página de descripción de la actividad de notas, para cada país en el que se trabaje
