@@ -45,6 +45,12 @@ Para finales de 2021, ya se habían resuelto todas las notas viejas, donde solo 
 
 Todo este esfuerzo lo he documentado en varias entradas de mi diario de OSM, el cual en algunas ocasiones ha sido publicado en el semanario.
 
+* Las notas de OpenStreetMap - https://www.openstreetmap.org/user/AngocA/diary/397138
+* Manipulación de notas - https://www.openstreetmap.org/user/AngocA/diary/397284
+* Análisis de notas - https://www.openstreetmap.org/user/AngocA/diary/397548
+* Tipos de notas - https://www.openstreetmap.org/user/AngocA/diary/398472
+
+
 ----
 
 Rafa no estaba interesado en resolver las notas de Bogotá.
