@@ -6,7 +6,9 @@ Agenda:
 * Importancia de las notas (Rafa)
 * Mecanismo de resolución de notas
 
-# Presentación del proyecto
+----
+
+# Historia - 1
 
 Como muchos de los que conocemos el mundo de OSM, principalmente mapeamos, colaboramos en muchas cosas, en artículos del Wiki, en chats, respondiendo foros, o jugando con los datos.
 Sin embargo, opciones como las notas simplemente sabemos que existen pero no sabemos realmente su uso en este ecosistema.
@@ -24,6 +26,8 @@ Primero me enfoqué en las notas de 2020 y lo fui haciendo así durante los prim
 Como vi que esta tarea era muy grande, me enfoqué en mi ciudad, en Bogotá, donde había más de 2000 notas abiertas!
 
 -----
+
+# Historia - 2
 
 Pero me dije: Sí yo las resuelvo solo entonces sería una tarea muy ambiciosa, tenía que involucrar a otras personas.
 En años pasados, yo había coordinado eventos presenciales del grupo de MaptimeBogota, donde habíamos hecho Mapping parties en diferentes lugares de Bogotá.
@@ -53,13 +57,29 @@ Todo este esfuerzo lo he documentado en varias entradas de mi diario de OSM, el 
 
 ----
 
+# Propuesta
+
 Rafa no estaba interesado en resolver las notas de Bogotá.
 Es más, él vive en Cúcuta y no le interesaba solo resolver las notas donde vive, ni tampoco las de solo Colombia.
 Él quería, o aún, él quiere que esta iniciativa supere las fronteras.
 Él desde el principio ha dicho que quiere resolver las notas de Latinoamérica.
-Es por él que hoy estamos aquí convocando a la comunidad Lationamericana, para que también.
-Gracias a esta idea, muchas de las decisiones tomadas tienen un mayor espectro, y ahora él mismo se las va a comentar.
+Es por él que hoy estamos aquí convocando a la comunidad Lationamericana, para que también las resuelvan.
+Gracias a esta idea, muchas de las decisiones tomadas tienen un mayor espectro, y ahora él mismo se las vamos a comentar.
 
+
+* Hacer una Notathon
+* Reportar la actividad a realizar sobre Latam, como un organizedEditing.
+  * Similar a https://wiki.openstreetmap.org/wiki/Organised_Editing/Activities/Notes_resolution_in_Colombia
+* Ya tenemos el Hashtag para las notas y commits.
+  * #ONL
+* Tenemos el canal de telegram.
+  * https://bit.ly/osm-nl 
+* Tenemos la metodología.
+  * https://wiki.openstreetmap.org/wiki/ES:Colombia/Resoluci%C3%B3n_de_notas#Metodolog.C3.ADa
+* Tenemos el Logo.
+* Hacer una página de descripción de la actividad de notas, para cada país en el que se trabaje
+  * https://bit.ly/osm-wiki-co
+  * -> https://wiki.openstreetmap.org/wiki/ES:Colombia/Notas
 # Importancia de las notas
 
 ToDo Rafa
@@ -83,18 +103,3 @@ ToDo JuanMelo
   * Mensaje personalizado
   * Más mensaje predeterminado (links + hashtag)
 
-# Propuesta
-
-* Hacer una Notathon
-* Reportar la actividad a realizar sobre Latam, como un organizedEditing.
-  * Similar a https://wiki.openstreetmap.org/wiki/Organised_Editing/Activities/Notes_resolution_in_Colombia
-* Ya tenemos el Hashtag para las notas y commits.
-  * #ONL
-* Tenemos el canal de telegram.
-  * https://bit.ly/osm-nl 
-* Tenemos la metodología.
-  * https://wiki.openstreetmap.org/wiki/ES:Colombia/Resoluci%C3%B3n_de_notas#Metodolog.C3.ADa
-* Tenemos el Logo.
-* Hacer una página de descripción de la actividad de notas, para cada país en el que se trabaje
-  * https://bit.ly/osm-wiki-co
-  * -> https://wiki.openstreetmap.org/wiki/ES:Colombia/Notas
