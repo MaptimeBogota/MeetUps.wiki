@@ -49,7 +49,7 @@ Todo este esfuerzo lo he documentado en varias entradas de mi diario de OSM, el 
 * Manipulación de notas - https://www.openstreetmap.org/user/AngocA/diary/397284
 * Análisis de notas - https://www.openstreetmap.org/user/AngocA/diary/397548
 * Tipos de notas - https://www.openstreetmap.org/user/AngocA/diary/398472
-
+* Técnicas de creación y resolución de notas - https://www.openstreetmap.org/user/AngocA/diary/398514.
 
 ----
 
